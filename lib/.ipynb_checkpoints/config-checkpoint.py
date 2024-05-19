@@ -53,6 +53,26 @@ COCO_KPS_NAMES = [
     "right_ankle",
 ]
 
+CONNECTIONS = [
+    ("left_shoulder", "neck"), ("right_shoulder", "neck"), ("neck", "nose"), #Neck connections
+    ("nose", "left_eye"), ("nose", "right_eye"), ("left_eye", "left_ear"), ("right_eye", "right_ear"),   #Face connections
+    ("left_shoulder", "chest"), ("right_shoulder", "chest"), ("chest", "left_hip"), ("chest", "right_hip"), #Chest connections
+    ("left_shoulder", "left_elbow"), ("left_elbow", "left_wrist"), #Left upper side
+    ("right_shoulder", "right_elbow"), ("right_elbow", "right_wrist"), #Right upper side
+    ("left_hip", "left_knee"), ("left_knee", "left_ankle"), #Left lower side
+    ("right_hip", "right_knee"), ("right_knee", "right_ankle"), #Right lower side
+]
+
+CONNECTION_COLORS = [
+    (255, 0, 0), (255, 0, 0), (255, 0, 0),#Neck connections
+    (0, 0, 255), (0, 0, 255), (0, 0, 255), (0, 0, 255), #Face connections
+    (0, 255, 0), (0, 255, 0), (0, 255, 0), (0, 255, 0), #Chest connections
+    (255, 0, 0), (255, 0, 0), #Left upper side
+    (255, 0, 0), (255, 0, 0), #Right upper side
+    (255, 0, 0), (255, 0, 0), #Left lower side
+    (255, 0, 0), (255, 0, 0) #Right lower side
+]
+
 #============== Transformations ==============#
 
 segmentation_transformations = transforms.Compose([
